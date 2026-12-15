@@ -5,7 +5,7 @@
 [![Subject](<https://img.shields.io/badge/UC-Epidemiologia%202026%2F2027-success?style=flat-square>)](https://sigarra.up.pt/icbas/pt/ucurr_geral.ficha_uc_view?pv_ocorrencia_id=594820)
 [![GitHub Pages](<https://img.shields.io/badge/Web-GitHub%20Pages-informational?style=flat-square>)](https://amarcos20.github.io/FCUP-EPIDEMIOLOGY/)
 
-> **Consumo Habitual de Cafeína e o Risco de Doença de Parkinson: Protocolo de um Estudo Caso-Controlo nas Unidades Locais de Saúde de Santo António e São João**
+> **Consumo Habitual de Cafeína e o Risco de Doença de Parkinson: Protocolo de um Estudo Caso-Controlo Multicêntrico em Unidades Locais de Saúde de Portugal Continental**
 
 Trabalho final desenvolvido no âmbito da Unidade Curricular de **Epidemiologia** da Licenciatura em **Bioinformática** (FCUP / ICBAS, Universidade do Porto, ano letivo 2026/2027).
 
@@ -16,11 +16,12 @@ Trabalho final desenvolvido no âmbito da Unidade Curricular de **Epidemiologia*
 
 ## 1. Destaques do Protocolo
 
-* **Desenho de Estudo:** Observacional, caso-controlo multicêntrico, emparelhado 1:1 por sexo e idade (±3 anos).
-* **População:** Utentes com idade igual ou superior a 50 anos atendidos nas ULS de Santo António e de São João.
-* **Exposição:** Consumo habitual de cafeína (café expresso, filtro, galão, chá e energéticos) nos 5 a 10 anos anteriores ao início dos sintomas (janela pré-prodrómica).
-* **Tamanho Amostral:** 1360 pares caso-controlo (2720 participantes) calculados pelo método de Dupont (1988) para dados emparelhados ($\alpha = 0{,}05$; poder $= 80\%$; $\text{OR} = 0{,}75$; $p_0 = 80\%$).
-* **Análise Estatística:** Regressão logística condicional multivariada com ajuste para fatores de confusão (tabagismo, álcool, terapêutica hormonal de substituição, história familiar, pesticidas e traumatismos cranianos) e avaliação de dose-resposta e termos de interação.
+* **Desenho de Estudo:** Observacional, caso-controlo multicêntrico, emparelhado 1:3 por sexo e idade (±3 anos).
+* **População:** Adultos dos 50 aos 80 anos acompanhados em 12 Unidades Locais de Saúde (ULS) selecionadas de Portugal continental (~43% da população do continente).
+* **Exposição:** Consumo habitual de cafeína (expresso, galão ou meia de leite, filtro, instantâneo, descafeinado, chá, refrigerantes de cola e bebidas energéticas) no ano situado 5 anos antes dos sintomas motores.
+* **Tamanho Amostral:** 827 casos e 2.481 controlos (3.308 participantes) calculados pelo método de Dupont (1988) para estudos emparelhados ($M = 3$; $\alpha = 0{,}05$; poder $= 80\%$; $\text{OR} = 0{,}75$; $p_0 = 80\%$; $\Phi = 0{,}20$).
+* **Duração Estimada:** ~3 anos de recrutamento (≈ 300 casos/ano nas 12 ULS) e ~4,5 anos de duração total do estudo.
+* **Análise Estatística:** Regressão logística condicional multivariada com ajuste para fatores de confusão (tabagismo, álcool, atividade física, terapêutica hormonal de substituição, história familiar, pesticidas, traumatismos cranianos, condições sociodemográficas/socioeconómicas e profissão), relação dose-resposta e análise exploratória de modificação de efeito.
 
 ---
 
@@ -28,11 +29,11 @@ Trabalho final desenvolvido no âmbito da Unidade Curricular de **Epidemiologia*
 
 | Ficheiro / Pasta                                                                                                        | Descrição                                                                                                               |
 | ----------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
-| [`index.html`](index.html)                                                                                             | Protocolo completo e anexo interativo numa página única, com hiperligações para as referências (DOI) e glossário    |
-| [`documentos/Protocolo_Cafeina_Parkinson.pdf`](documentos/Protocolo_Cafeina_Parkinson.pdf)                             | Protocolo de investigação epidemiológica (versão formal de entrega, máx. 3 páginas)                                 |
-| [`documentos/Anexo_Protocolo_Cafeina_Parkinson.pdf`](documentos/Anexo_Protocolo_Cafeina_Parkinson.pdf)                 | Anexo metodológico: lista de abreviaturas, glossário alargado, teores de cafeína e cálculo de Dupont                  |
-| [`documentos/Apresentacao_Protocolo_Cafeina_Parkinson.pptx`](documentos/Apresentacao_Protocolo_Cafeina_Parkinson.pptx) | Diapositivos de suporte à apresentação oral em aula                                                                    |
-| [`artigos/`](artigos/)                                                                                                 | Repositório dos artigos científicos, meta-análises e relatórios oficiais utilizados como referências bibliográficas |
+| [`index.html`](index.html)                                                       | Protocolo completo e apêndice interativo numa página única, com hiperligações para as referências (DOI), glossário, fórmulas de Dupont (1:3) e Tabelas 1–9 |
+| [`documentos/Protocolo_Cafeina_Parkinson.pdf`](documentos/Protocolo_Cafeina_Parkinson.pdf) | Protocolo de investigação epidemiológica e apêndice metodológico (versão final em PDF, 14 páginas)                                                          |
+| [`documentos/Protocolo_Cafeina_Parkinson.docx`](documentos/Protocolo_Cafeina_Parkinson.docx) | Versão editável do protocolo de investigação epidemiológica (DOCX)                                                                                        |
+| [`documentos/Apresentacao_Cafeina_Parkinson.pdf`](documentos/Apresentacao_Cafeina_Parkinson.pdf) | Diapositivos de suporte à apresentação oral em aula (PDF)                                                                                                  |
+| [`artigos/`](artigos/)                                                           | Repositório dos artigos científicos, meta-análises e relatórios oficiais utilizados como referências bibliográficas                                         |
 
 ---
 
