@@ -10,7 +10,7 @@
 Trabalho final desenvolvido no âmbito da Unidade Curricular de **Epidemiologia** da Licenciatura em **Bioinformática** (FCUP / ICBAS, Universidade do Porto, ano letivo 2026/2027).
 
 **Versão Web Interativa:** [https://amarcos20.github.io/FCUP-EPIDEMIOLOGY/](https://amarcos20.github.io/FCUP-EPIDEMIOLOGY/)
-*(Para obter o documento formatado, basta aceder à página web e clicar em **Guardar PDF**).*
+*(O site mostra exatamente os PDFs de `documentos/`.)*
 
 ---
 
@@ -27,13 +27,24 @@ Trabalho final desenvolvido no âmbito da Unidade Curricular de **Epidemiologia*
 
 ## 2. Estrutura do Repositório
 
-| Ficheiro / Pasta                                                                                                        | Descrição                                                                                                               |
-| ----------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
-| [`index.html`](index.html)                                                       | Protocolo completo e apêndice interativo numa página única, com hiperligações para as referências (DOI), glossário, fórmulas de Dupont (1:3) e Tabelas 1–9 |
-| [`documentos/Protocolo_Cafeina_Parkinson.pdf`](documentos/Protocolo_Cafeina_Parkinson.pdf) | Protocolo de investigação epidemiológica e apêndice metodológico (versão final em PDF, 14 páginas)                                                          |
-| [`documentos/Protocolo_Cafeina_Parkinson.docx`](documentos/Protocolo_Cafeina_Parkinson.docx) | Versão editável do protocolo de investigação epidemiológica (DOCX)                                                                                        |
-| [`documentos/Apresentacao_Cafeina_Parkinson.pdf`](documentos/Apresentacao_Cafeina_Parkinson.pdf) | Diapositivos de suporte à apresentação oral em aula (PDF)                                                                                                  |
-| [`artigos/`](artigos/)                                                           | Repositório dos artigos científicos, meta-análises e relatórios oficiais utilizados como referências bibliográficas                                         |
+| Ficheiro / Pasta | Descrição |
+| --- | --- |
+| [`documentos/Protocolo_Cafeina_Parkinson.pdf`](documentos/Protocolo_Cafeina_Parkinson.pdf) | Protocolo de investigação epidemiológica e apêndice metodológico (versão final em PDF) |
+| [`documentos/Protocolo_Cafeina_Parkinson.docx`](documentos/Protocolo_Cafeina_Parkinson.docx) | Versão editável do protocolo (DOCX) |
+| [`documentos/Apresentacao_Cafeina_Parkinson.pdf`](documentos/Apresentacao_Cafeina_Parkinson.pdf) | Diapositivos da apresentação oral (PDF) |
+| [`artigos/`](artigos/) | Artigos científicos, meta-análises e relatórios oficiais usados como referência |
+| `index.html`, `apresentacao/`, `documento/`, `downloads/` | Site do GitHub Pages, gerado a partir dos PDFs: é igual aos PDFs |
+| [`versao-html-antiga/`](versao-html-antiga/) | Versão anterior do protocolo em HTML (texto), arquivada |
+| [`scripts/build_pages.py`](scripts/build_pages.py) | Gera o site a partir dos PDFs |
+
+Para atualizar o site depois de alterar um PDF (requer `pdftoppm` e `pdfinfo`):
+
+```bash
+python scripts/build_pages.py --out . --title "Cafeína e Doença de Parkinson: protocolo de estudo caso-controlo" \
+  --slides documentos/Apresentacao_Cafeina_Parkinson.pdf --slides-title "Apresentação" \
+  --doc documentos/Protocolo_Cafeina_Parkinson.pdf --doc-title "Protocolo" \
+  --download documentos/Protocolo_Cafeina_Parkinson.pdf --download documentos/Apresentacao_Cafeina_Parkinson.pdf --download documentos/Protocolo_Cafeina_Parkinson.docx
+```
 
 ---
 
