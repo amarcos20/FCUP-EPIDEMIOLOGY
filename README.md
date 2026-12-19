@@ -10,7 +10,7 @@
 Trabalho final desenvolvido no âmbito da Unidade Curricular de **Epidemiologia** da Licenciatura em **Bioinformática** (FCUP / ICBAS, Universidade do Porto, ano letivo 2026/2027).
 
 **Versão Web Interativa:** [https://amarcos20.github.io/FCUP-EPIDEMIOLOGY/](https://amarcos20.github.io/FCUP-EPIDEMIOLOGY/)
-*(O site mostra exatamente os PDFs de `documentos/`.)*
+*(Para obter o documento formatado, basta aceder à página web e clicar em **Guardar PDF**).*
 
 ---
 
@@ -18,7 +18,7 @@ Trabalho final desenvolvido no âmbito da Unidade Curricular de **Epidemiologia*
 
 * **Desenho de Estudo:** Observacional, caso-controlo multicêntrico, emparelhado 1:3 por sexo e idade (±3 anos).
 * **População:** Adultos dos 50 aos 80 anos acompanhados em 12 Unidades Locais de Saúde (ULS) selecionadas de Portugal continental (~43% da população do continente).
-* **Exposição:** Consumo habitual de cafeína (expresso, galão ou meia de leite, filtro, instantâneo, descafeinado, chá, refrigerantes de cola e bebidas energéticas) no ano situado 5 anos antes dos sintomas motores.
+* **Exposição:** Consumo habitual de cafeína (expresso, galão ou meia de leite, filtro, instantâneo, descafeinado, chá, refrigerantes de cola e bebidas energéticas) nos 5 anos antes dos sintomas motores.
 * **Tamanho Amostral:** 827 casos e 2.481 controlos (3.308 participantes) calculados pelo método de Dupont (1988) para estudos emparelhados ($M = 3$; $\alpha = 0{,}05$; poder $= 80\%$; $\text{OR} = 0{,}75$; $p_0 = 80\%$; $\Phi = 0{,}20$).
 * **Duração Estimada:** ~3 anos de recrutamento (≈ 300 casos/ano nas 12 ULS) e ~4,5 anos de duração total do estudo.
 * **Análise Estatística:** Regressão logística condicional multivariada com ajuste para fatores de confusão (tabagismo, álcool, atividade física, terapêutica hormonal de substituição, história familiar, pesticidas, traumatismos cranianos, condições sociodemográficas/socioeconómicas e profissão), relação dose-resposta e análise exploratória de modificação de efeito.
@@ -27,24 +27,14 @@ Trabalho final desenvolvido no âmbito da Unidade Curricular de **Epidemiologia*
 
 ## 2. Estrutura do Repositório
 
-| Ficheiro / Pasta | Descrição |
-| --- | --- |
-| [`documentos/Protocolo_Cafeina_Parkinson.pdf`](documentos/Protocolo_Cafeina_Parkinson.pdf) | Protocolo de investigação epidemiológica e apêndice metodológico (versão final em PDF) |
-| [`documentos/Protocolo_Cafeina_Parkinson.docx`](documentos/Protocolo_Cafeina_Parkinson.docx) | Versão editável do protocolo (DOCX) |
-| [`documentos/Apresentacao_Cafeina_Parkinson.pdf`](documentos/Apresentacao_Cafeina_Parkinson.pdf) | Diapositivos da apresentação oral (PDF) |
-| [`artigos/`](artigos/) | Artigos científicos, meta-análises e relatórios oficiais usados como referência |
-| `index.html`, `apresentacao/`, `documento/`, `downloads/` | Site do GitHub Pages, gerado a partir dos PDFs: é igual aos PDFs |
-| [`versao-html-antiga/`](versao-html-antiga/) | Versão anterior do protocolo em HTML (texto), arquivada |
-| [`scripts/build_pages.py`](scripts/build_pages.py) | Gera o site a partir dos PDFs |
-
-Para atualizar o site depois de alterar um PDF (requer `pdftoppm` e `pdfinfo`):
-
-```bash
-python scripts/build_pages.py --out . --title "Cafeína e Doença de Parkinson: protocolo de estudo caso-controlo" \
-  --slides documentos/Apresentacao_Cafeina_Parkinson.pdf --slides-title "Apresentação" \
-  --doc documentos/Protocolo_Cafeina_Parkinson.pdf --doc-title "Protocolo" \
-  --download documentos/Protocolo_Cafeina_Parkinson.pdf --download documentos/Apresentacao_Cafeina_Parkinson.pdf --download documentos/Protocolo_Cafeina_Parkinson.docx
-```
+| Ficheiro / Pasta                                                                                                        | Descrição                                                                                                               |
+| ----------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| [`index.html`](index.html)                                                       | Protocolo completo e apêndice interativo numa página única, com hiperligações para as referências (DOI), glossário, fórmulas de Dupont (1:3) e Tabelas 1–9 |
+| [`documentos/Protocolo_Cafeina_Parkinson.pdf`](documentos/Protocolo_Cafeina_Parkinson.pdf) | Protocolo de investigação epidemiológica e apêndice metodológico (versão final em PDF, 14 páginas)                                                          |
+| [`documentos/Protocolo_Cafeina_Parkinson.docx`](documentos/Protocolo_Cafeina_Parkinson.docx) | Versão editável do protocolo de investigação epidemiológica (DOCX)                                                                                        |
+| [`documentos/Apresentacao_Cafeina_Parkinson.pdf`](documentos/Apresentacao_Cafeina_Parkinson.pdf) | Diapositivos de suporte à apresentação oral em aula (PDF)                                                                                                  |
+| [`documentos/Apresentacao_Cafeina_Parkinson.pptx`](documentos/Apresentacao_Cafeina_Parkinson.pptx) | Versão editável dos diapositivos de suporte à apresentação oral (PPTX)                                                                                   |
+| [`artigos/`](artigos/)                                                           | Repositório dos artigos científicos, meta-análises e relatórios oficiais utilizados como referências bibliográficas                                         |
 
 ---
 
